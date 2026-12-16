@@ -30,6 +30,44 @@
 			height: auto;
 			margin-right: 10px;
 		}
+		.profile-container {
+   			display: flex;
+   			align-items: center;       /* Vertical alignment */
+    		justify-content: flex-start;
+    		gap: 40px;                 /* Space between image and text */
+
+    		width: 100%;
+    		padding: 40px;
+    		box-sizing: border-box;
+		}
+
+		.profile-image {
+    		flex: 0 0 30%;             /* Image section width */
+		}
+
+		.profile-image img {
+   			 width: 100%;
+    		max-width: 250px;
+    		height: auto;
+    		display: block;
+    		object-fit: cover;
+		}
+
+		.profile-info {
+    		flex: 1;
+    		text-align: left;
+		}
+
+		.profile-info h1 {
+    		font-size: 36px;
+    		margin: 0 0 20px;
+		}
+
+		.profile-info p {
+    		font-size: 18px;
+    		line-height: 1.8;
+    		margin: 0;
+		}
 	</style>
 </head>
 
@@ -58,13 +96,20 @@
 		<!-- end #header -->
 		<div id="page-bgtop"></div>
 		<div id="page">
-			<div style="border-bottom: 1px dashed black;">
-				<img style="border-radius: 50%;margin-bottom:4%;padding-right: 70%;" src="images\DP.png" width="200"
-					height="200" alt="" />
-				<h2 style="padding-left: 35%;">Manav Jethva</h2><br>
-				<p style="padding-left: 35%;">👨‍💻 Professional Algorithmic Trader | Intraday & System-Based Trading | Non-Directional Option Seller | NISM - VIII : Equity Derivatives Certified</p>
+			<div class="profile-image">
+        		<img src="profile.jpg" alt="Profile Photo">
+    		</div>
 
-			</div>
+    		<div class="profile-info">
+        		<h1>Manav Jethva</h1>
+
+        		<p>
+            		👨‍💻 Professional Algorithmic Trader |
+           		 	Intraday & System-Based Trading |
+            		Non-Directional Option Seller |
+           			 NISM - VIII: Equity Derivatives Certified
+        		</p>
+    		</div>
 			<div id="content">
 				<div class="post">
 					<h2 class="title"><a href="#">Manav Jethva</a></h2>
