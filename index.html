@@ -1,174 +1,382 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" 
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 
 <html xmlns="http://www.w3.org/1999/xhtml">
 
 <head>
-	<meta name="keywords" content="" />
-	<meta name="description" content="" />
-	<meta http-equiv="content-type" content="text/html; charset=utf-8" />
-	<title>My Profile</title>
-	<link href="http://fonts.googleapis.com/css?family=Arvo" rel="stylesheet" type="text/css" />
-	<link href="http://fonts.googleapis.com/css?family=Coda:400,800" rel="stylesheet" type="text/css" />
-	<link href="style.css" rel="stylesheet" type="text/css" media="screen" />
-	<style>
-		img {
-			display: block;
-			margin-left: auto;
-			margin-right: auto;
-		}
+    <meta name="keywords" content="" />
+    <meta name="description" content="" />
+    <meta http-equiv="content-type" content="text/html; charset=utf-8" />
 
-		div.logo {
-			display: flex;
-			align-items: center;
-			padding-right: 38%;
-			padding-top: 3%;
-			padding-bottom: 3%;
-		}
+    <title>My Profile</title>
 
-		.image {
-			width: 50px;
-			height: auto;
-			margin-right: 10px;
-		}
-	</style>
+    <link href="http://fonts.googleapis.com/css?family=Arvo" rel="stylesheet" type="text/css" />
+    <link href="http://fonts.googleapis.com/css?family=Coda:400,800" rel="stylesheet" type="text/css" />
+    <link href="style.css" rel="stylesheet" type="text/css" media="screen" />
+
+    <style>
+
+        /* Header Logo */
+
+        img {
+            display: block;
+        }
+
+        div.logo {
+            display: flex;
+            align-items: center;
+            padding-right: 38%;
+            padding-top: 3%;
+            padding-bottom: 3%;
+        }
+
+        .image {
+            width: 50px;
+            height: auto;
+            margin-right: 10px;
+        }
+
+
+        /* Profile Section */
+
+        .profile-section {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            padding: 40px 50px;
+            border-bottom: 1px dashed black;
+        }
+
+        .profile-section img {
+            width: 250px;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+            margin: 0;
+            flex-shrink: 0;
+        }
+
+        .profile-details {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .profile-details h2 {
+            margin: 0 0 20px 0;
+            padding: 0;
+        }
+
+        .profile-details p {
+            margin: 0;
+            padding: 0;
+            line-height: 1.8;
+        }
+
+
+        /* Mobile Responsive Design */
+
+        @media (max-width: 600px) {
+
+            .profile-section {
+                flex-direction: column;
+                text-align: center;
+                padding: 25px;
+                gap: 20px;
+            }
+
+            .profile-section img {
+                width: 200px;
+                height: 200px;
+            }
+
+            .profile-details {
+                text-align: center;
+            }
+
+            div.logo {
+                padding-right: 0;
+                justify-content: center;
+            }
+
+        }
+
+    </style>
+
 </head>
 
 <body>
-	<div id="menu-wrapper">
-		<div id="menu" style="">
-			<ul>
-				<li class="current_page_item"><a href="index.html">Home</a></li>
-				<li><a href="projects.html">Projects</a></li>
-				<li><a href="certifications.html">Certifications</a></li>
-				<li><a href="internship.html">Internships</a></li>
 
-			</ul>
-		</div>
-		<!-- end #menu -->
-	</div>
-	<div id="header-wrapper">
-		<div id="header">
-			<div class="logo">
-				<img class="image" src="bussiness-man.png" alt="" width="60" height="60">
-				<h1 style="font-size: 300%;color:white;">My Profile</h1>
-			</div>
-		</div>
-	</div>
-	<div id="wrapper">
-		<!-- end #header -->
-		<div id="page-bgtop"></div>
-		<div id="page">
-			<div style="border-bottom: 1px dashed black;">
-				<img style="margin-bottom:4%;padding-right: 70%;" src="images\DP.png" width="200"
-					height="200" alt="" />
-				<h2 style="padding-left: 35%;">Manav Jethva</h2><br>
-				<p style="padding-left: 35%;">👨‍💻 Professional Algorithmic Trader | Intraday & System-Based Trading | Non-Directional Option Seller | NISM - VIII : Equity Derivatives Certified</p>
-			</div>
-			<div id="content">
-				<div class="post">
-					<h2 class="title"><a href="#">Manav Jethva</a></h2>
-					<div style="clear: both;">&nbsp;</div>
-					<div class="entry">
-						<p>👨‍💻 Professional Algorithmic Trader | Intraday & System-Based Trading | Non-Directional Option Seller | NISM - VIII : Equity Derivatives Certified<br>
-							<br>
-							I am an Algorithmic Intraday Trader specializing in the Indian derivatives market, with a primary focus on NIFTY, SENSEX, and Stock Options.<br>
-							<br>
-							My trading approach is completely systematic and data-driven. Rather than relying on emotions or discretionary decisions, I have designed, back-tested, optimized, and deployed automated trading strategies that execute trades based on predefined quantitative rules.<br>
-							<br>
-							I actively develop and refine strategies for:<br>
-							• Intraday Option Buying<br>
-							• Intraday Option Selling<br>
-							• Expiry-Day Trading<br>
-							• Index Options (NIFTY & SENSEX)<br>
-							• Stock Options<br>
-							<br>
-							My work involves extensive historical data analysis, strategy validation, and continuous performance improvement to ensure robust and disciplined execution in live market conditions.<br>
-							<br>
-							I am passionate about quantitative trading, market structure, automation, and leveraging technology to build scalable trading systems.<br>
-							<br>
-							I enjoy connecting with fellow traders, algorithm developers, fintech professionals, and individuals interested in systematic trading and financial markets.<br>
-						</p>
-					</div>
-				</div>
-				<div class="post">
-					<h2 class="title">Experience</h2>
-					<h1 style="display:inline-block;">
-						<!-- <img src="https://cdn-icons-png.flaticon.com/128/11289/11289005.png" width="27" height="27"> -->
-						Professional Trader
-					</h1>
+    <!-- Navigation Menu -->
 
-					<p> ➞ Trade index derivatives (Nifty - Sensex) and stock options using structured strategies.<br>
-						➞ Execute intraday and short-term trades based on breakout and momentum setups.<br>
-						➞ Apply strict risk management frameworks, including defined stop-loss and position sizing rules.<br>
-						➞ Develop and optimize rule-based and algorithmic trading strategies.<br>
-						➞ Analyze market behavior, volatility, and price action to refine trading edge.<br>
-						➞ Maintain performance tracking and continuous strategy improvement.</a></p>
-				</div>
-				<div class="post">
-					<h2 class="title"><a href="#">🚀Skills</a></h2>
-					<p> Intraday Trading <br>
-						Algorithmic Trading<br>
-						Technical Data Analysis<br>
-						Option Buying  <br>
-						Equity Trading<br>
-						Option Selling<br>
-						Future and Options<br>
-						Trade Automation<br>
-						Derivatives Trading<br>
-				</div>
-				<div class="post">
-					<h2 class="title"><a href="#">🌎Connect with Me</a></h2>
-					<p>
-						I'm open to connecting with fellow tech enthusiasts, professors, professionals, and anyone who
-						shares my passion for the limitless possibilities of computer science. Let's collaborate, learn,
-						and create together!
-						<br>
-						📧 E-mail: jethvamanav13@gmail.com <br>
-						<a href="https://www.linkedin.com/in/manav-jethva-8234a5248/">🔗 LinkedIn</a><br>
-						<a href="https://github.com/JethvaManav">🌐 GitHub</a>
-						<br>
-						Feel free to reach out, and let's explore the exciting world of technology together!</a>
-					</p>
-					<!-- <p>🧑‍💻Machine Learning, AI and Deep Learning.</p>
-				<p>📚 Lifelong Learner: In the fast-paced world of technology, learning is a continuous journey. I am committed to ongoing self-improvement through online courses, workshops, and hackathons. I'm always eager to expand my knowledge and skills.</p> -->
-				</div>
-				<div style="clear: both;">&nbsp;</div>
-			</div>
-			<!-- end #content -->
-			<!-- <div id="sidebar"> -->
-				<!-- <ul> -->
-					<!-- <li> -->
-						<!-- <h1>Other Skills</h1> -->
-						<!-- <p>Python <br>HTML & CSS <br>Java <br>C & C++ <br></p> -->
-					<!-- </li> -->
-					<!-- <li> -->
-						<!-- <h1>Other Projects</h1> -->
-						<!-- <ul> -->
-							<!-- <li><a href="https://drive.google.com/drive/folders/18u5E9puWO8VCZIquwaZm7SDSEhiHtPsM">Machine -->
-									<!-- Learning</a></li> -->
-							<!-- <li><a -->
-									<!-- href="https://drive.google.com/drive/folders/1gQPZusayycVPtrCE7syJy5JJ_lY0LeBg">EDA</a> -->
-							<!-- </li> -->
-							<!-- <li><a -->
-									<!-- href="https://drive.google.com/drive/folders/1z11lqfNRRbOrMzKvJE7bsOoTG_Tdxphr">Streamlit</a> -->
-							<!-- </li> -->
-							<!-- <li><a href="https://drive.google.com/drive/folders/1wni_M5zC4lNCi4ixrq2yZ5ITx2y-lrF4">Web -->
-									<!-- Scrapping</a></li> -->
-						<!-- </ul> -->
-					<!-- </li> -->
-				<!-- </ul> -->
-			<!-- </div> -->
-			<!-- end #sidebar -->
-			<div style="clear: both;">&nbsp;</div>
-		</div>
-		<div id="page-bgbtm"></div>
-		<!-- end #page -->
-	</div>
-	<div id="footer">
-		<!-- <p>2012. Sitename.com. All rights reserved. Design by <a href="http://www.freecsstemplates.org/">FCT</a>. Photos -->
-		<!-- by <a href="http://fotogrph.com/">fotogrph</a>.</p> -->
-	</div>
-	<!-- end #footer -->
+    <div id="menu-wrapper">
+
+        <div id="menu">
+
+            <ul>
+                <li class="current_page_item"><a href="index.html">Home</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="certifications.html">Certifications</a></li>
+                <li><a href="internship.html">Internships</a></li>
+            </ul>
+
+        </div>
+
+    </div>
+
+
+    <!-- Header -->
+
+    <div id="header-wrapper">
+
+        <div id="header">
+
+            <div class="logo">
+
+                <img class="image" src="bussiness-man.png" alt="Logo" />
+
+                <h1 style="font-size: 300%; color:white;">
+                    My Profile
+                </h1>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Main Wrapper -->
+
+    <div id="wrapper">
+
+        <div id="page-bgtop"></div>
+
+        <div id="page">
+
+
+            <!-- Profile Section -->
+
+            <div class="profile-section">
+
+                <img src="images/DP.png" alt="Manav Jethva" />
+
+                <div class="profile-details">
+
+                    <h2>Manav Jethva</h2>
+
+                    <p>
+                        👨‍💻 Professional Algorithmic Trader |
+                        Intraday & System-Based Trading |
+                        Non-Directional Option Seller |
+                        NISM - VIII: Equity Derivatives Certified
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Main Content -->
+
+            <div id="content">
+
+
+                <!-- About Me -->
+
+                <div class="post">
+
+                    <h2 class="title">
+                        <a href="#">Manav Jethva</a>
+                    </h2>
+
+                    <div style="clear: both;">&nbsp;</div>
+
+                    <div class="entry">
+
+                        <p>
+
+                            👨‍💻 Professional Algorithmic Trader |
+                            Intraday & System-Based Trading |
+                            Non-Directional Option Seller |
+                            NISM - VIII: Equity Derivatives Certified
+
+                            <br><br>
+
+                            I am an Algorithmic Intraday Trader specializing in the Indian derivatives market, with a primary focus on NIFTY, SENSEX, and Stock Options.
+
+                            <br><br>
+
+                            My trading approach is completely systematic and data-driven. Rather than relying on emotions or discretionary decisions, I have designed, back-tested, optimized, and deployed automated trading strategies that execute trades based on predefined quantitative rules.
+
+                            <br><br>
+
+                            I actively develop and refine strategies for:
+
+                            <br>
+                            • Intraday Option Buying
+                            <br>
+                            • Intraday Option Selling
+                            <br>
+                            • Expiry-Day Trading
+                            <br>
+                            • Index Options (NIFTY & SENSEX)
+                            <br>
+                            • Stock Options
+
+                            <br><br>
+
+                            My work involves extensive historical data analysis, strategy validation, and continuous performance improvement to ensure robust and disciplined execution in live market conditions.
+
+                            <br><br>
+
+                            I am passionate about quantitative trading, market structure, automation, and leveraging technology to build scalable trading systems.
+
+                            <br><br>
+
+                            I enjoy connecting with fellow traders, algorithm developers, fintech professionals, and individuals interested in systematic trading and financial markets.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Experience -->
+
+                <div class="post">
+
+                    <h2 class="title">Experience</h2>
+
+                    <h1 style="display:inline-block;">
+                        Professional Trader
+                    </h1>
+
+                    <p>
+
+                        ➞ Trade index derivatives (Nifty - Sensex) and stock options using structured strategies.
+                        <br>
+
+                        ➞ Execute intraday and short-term trades based on breakout and momentum setups.
+                        <br>
+
+                        ➞ Apply strict risk management frameworks, including defined stop-loss and position sizing rules.
+                        <br>
+
+                        ➞ Develop and optimize rule-based and algorithmic trading strategies.
+                        <br>
+
+                        ➞ Analyze market behavior, volatility, and price action to refine trading edge.
+                        <br>
+
+                        ➞ Maintain performance tracking and continuous strategy improvement.
+
+                    </p>
+
+                </div>
+
+
+                <!-- Skills -->
+
+                <div class="post">
+
+                    <h2 class="title">
+                        <a href="#">🚀 Skills</a>
+                    </h2>
+
+                    <p>
+
+                        Intraday Trading
+                        <br>
+
+                        Algorithmic Trading
+                        <br>
+
+                        Technical Data Analysis
+                        <br>
+
+                        Option Buying
+                        <br>
+
+                        Equity Trading
+                        <br>
+
+                        Option Selling
+                        <br>
+
+                        Future and Options
+                        <br>
+
+                        Trade Automation
+                        <br>
+
+                        Derivatives Trading
+
+                    </p>
+
+                </div>
+
+
+                <!-- Contact -->
+
+                <div class="post">
+
+                    <h2 class="title">
+                        <a href="#">🌎 Connect with Me</a>
+                    </h2>
+
+                    <p>
+
+                        I'm open to connecting with fellow tech enthusiasts, professors, professionals, and anyone who shares my passion for the limitless possibilities of computer science. Let's collaborate, learn, and create together!
+
+                        <br><br>
+
+                        📧 E-mail: jethvamanav13@gmail.com
+
+                        <br>
+
+                        <a href="https://www.linkedin.com/in/manav-jethva-8234a5248/">
+                            🔗 LinkedIn
+                        </a>
+
+                        <br>
+
+                        <a href="https://github.com/JethvaManav">
+                            🌐 GitHub
+                        </a>
+
+                        <br><br>
+
+                        Feel free to reach out, and let's explore the exciting world of technology together!
+
+                    </p>
+
+                </div>
+
+
+                <div style="clear: both;">&nbsp;</div>
+
+            </div>
+
+            <!-- End Content -->
+
+
+            <div style="clear: both;">&nbsp;</div>
+
+        </div>
+
+        <div id="page-bgbtm"></div>
+
+    </div>
+
+
+    <!-- Footer -->
+
+    <div id="footer">
+
+    </div>
+
 </body>
 
 </html>
